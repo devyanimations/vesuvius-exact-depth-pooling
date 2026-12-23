@@ -32,7 +32,8 @@ def main():
  spec['roi']=roi;fixtures={r['source_sha256']:r for r in m['fixtures']};rows=[]
  # Test exact source helper on all possible four-byte sums + randomized shapes.
  fn=fns['candidate']._mean4_uint8
- x=np.arange(1021,dtype=np.uint16);parts=np.stack([np.clip(x-255*i,0,255).astype('u1') for i in range(4)])
+ x=np.arange(1021,dtype=np.int16);parts=np.stack([np.clip(x-255*i,0,255).astype('u1') for i in range(4)])
+ assert np.array_equal(parts.sum(axis=0,dtype=np.int16),x),'All 1,021 sums must be represented'
  block=np.tile(parts[:,None,:],(21,1,1));raw=np.rint(block.astype('f').reshape(21,4,1,1021).mean(1)).astype('u1');assert np.array_equal(fn(block),raw)
  g=np.random.default_rng(21213)
  for i in range(100):
