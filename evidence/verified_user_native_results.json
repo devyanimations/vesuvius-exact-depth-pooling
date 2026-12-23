@@ -1,0 +1,152 @@
+{
+  "status": "verified_log_consistency_and_independent_local_native_reproduction",
+  "user_reported_native_runs": 30,
+  "source_code_hashes": {
+    "upstream": "94212689921d9f2a5cd9177ea94ee1ca3ed1cabe3263c8cf2b3aa6e68662a695",
+    "reviewed_candidate": "a854177457933e48eece687c0407fda6006154e9dc8ab1746e045520d8dacfb0",
+    "frozen_commit": "71b92c0c0fd64c5b4bd573a59c651540c63af160"
+  },
+  "local_native_extension": "_reader.cpython-312-x86_64-linux-gnu.so",
+  "source_data_count": 25591808,
+  "total_output_voxels": 6193152,
+  "different_voxels": 0,
+  "specimens": [
+    {
+      "specimen": "roi",
+      "scroll": "PHerc0814",
+      "fixture": "PHerc0814-captured-84x512x512.zarr",
+      "source_sha256": "c625bb60e592ff0ebbe86a5403abe9b63e06aa7339517615f4611a7938905c07",
+      "output_sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176",
+      "shape": [
+        84,
+        512,
+        512
+      ],
+      "output_voxels": 5505024,
+      "user_native_median_ms": {
+        "original": 217.67406499998287,
+        "candidate": 168.92807400017773
+      },
+      "user_native_time_reduction_percent": 22.394027970125418,
+      "user_native_speed_ratio": 1.2885606272865804,
+      "user_reported_output_bytes": {
+        "original": 4832371,
+        "candidate": 4832371
+      },
+      "local_reproduced_bytes": {
+        "original": 4832424,
+        "candidate": 4832424
+      },
+      "local_reproduction_exact": true,
+      "local_metadata_exact": true,
+      "provided_raw_times_ms": {
+        "original": [
+          236.11901899994336,
+          217.67406499998287,
+          222.63149600007637,
+          200.55398399995283,
+          202.29579800002284
+        ],
+        "candidate": [
+          193.1722719998561,
+          165.25058299998818,
+          168.92807400017773,
+          180.95416500000283,
+          135.19881299998815
+        ]
+      }
+    },
+    {
+      "specimen": "tile-1",
+      "scroll": "PHerc1667",
+      "fixture": "PHerc1667-fresh-28-54.zarr",
+      "source_sha256": "3fd67fa99c9fe0a820c5f166eebde6e61347455b8d1be06c6bd8f82b4e2b04a5",
+      "output_sha256": "9fe71f3604adc7eb5487f3c09136996bab8a7acf022485ac641ee3040f721f89",
+      "shape": [
+        109,
+        128,
+        128
+      ],
+      "output_voxels": 344064,
+      "user_native_median_ms": {
+        "original": 16.049150000071677,
+        "candidate": 12.695015999952375
+      },
+      "user_native_time_reduction_percent": 20.899137961227368,
+      "user_native_speed_ratio": 1.2642087257024242,
+      "user_reported_output_bytes": {
+        "original": 273557,
+        "candidate": 273557
+      },
+      "local_reproduced_bytes": {
+        "original": 273610,
+        "candidate": 273610
+      },
+      "local_reproduction_exact": true,
+      "local_metadata_exact": true,
+      "provided_raw_times_ms": {
+        "original": [
+          25.33988400000453,
+          16.049150000071677,
+          14.26271800005452,
+          14.385039999979199,
+          26.756517999956486
+        ],
+        "candidate": [
+          16.11412400006884,
+          12.502003999998124,
+          14.339260000042486,
+          12.66539800008104,
+          12.695015999952375
+        ]
+      }
+    },
+    {
+      "specimen": "tile-2",
+      "scroll": "PHerc1667",
+      "fixture": "PHerc1667-fresh-37-38.zarr",
+      "source_sha256": "7a5fbc7b1fe6ce9ea673bda120197b9e03e352241770e6ea103a222d18853168",
+      "output_sha256": "d53548f3d135bf2420f1cbfd2bfd28a8254448fb6634fef2018be338525dcc51",
+      "shape": [
+        109,
+        128,
+        128
+      ],
+      "output_voxels": 344064,
+      "user_native_median_ms": {
+        "original": 27.669880999837915,
+        "candidate": 20.617836000155876
+      },
+      "user_native_time_reduction_percent": 25.48635825258283,
+      "user_native_speed_ratio": 1.3420361380131611,
+      "user_reported_output_bytes": {
+        "original": 276137,
+        "candidate": 276137
+      },
+      "local_reproduced_bytes": {
+        "original": 276190,
+        "candidate": 276190
+      },
+      "local_reproduction_exact": true,
+      "local_metadata_exact": true,
+      "provided_raw_times_ms": {
+        "original": [
+          31.727486999898247,
+          27.669880999837915,
+          49.494520000052944,
+          19.91574099997706,
+          19.397752000031687
+        ],
+        "candidate": [
+          20.72354200004156,
+          20.617836000155876,
+          18.804940999871178,
+          22.31836300006762,
+          18.62848800010397
+        ]
+      }
+    }
+  ],
+  "limitations": "Incoming JSON files are internally consistent and match exact frozen files and local reproduced hashes. The user reports independent Colab execution and visual inspection; local reproduction used another Python version and does not independently attest the remote VM, times, or identity.",
+  "public_extract_note": "Public proposal: full timing arrays and verified fixture/output hashes retained; unrelated private attachment fingerprints omitted."
+}

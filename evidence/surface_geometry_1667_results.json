@@ -1,0 +1,21 @@
+{
+  "key": "1667",
+  "shape": [
+    109,
+    9500,
+    7830
+  ],
+  "present_chunks": 3912,
+  "summary": {
+    "reviewed_byte_parity_8": {
+      "elapsed_ms": 5358.337996,
+      "pipeline_peak_kib": 5860948
+    },
+    "original_8": {
+      "elapsed_ms": 6559.231116,
+      "pipeline_peak_kib": 6489812
+    }
+  },
+  "limitations": "Published PHerc1667 source geometry and present count; deterministic synthetic occupancy and reused authentic CT samples. Local native fresh process, repeated sampled data, no cold cache or remote IO.",
+  "note": "Supplementary local geometry surrogate only; not a measured entire scroll; other variants omitted."
+}

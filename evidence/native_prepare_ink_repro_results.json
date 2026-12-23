@@ -1,0 +1,29 @@
+{
+  "note": "Actual same official model prediction exact before/after on two real native public labeled tiles; model-label overlap not audited, not ink discovery. No network.",
+  "rows": [
+    {
+      "tile": "fresh-28-54",
+      "source_sha256": "3fd67fa99c9fe0a820c5f166eebde6e61347455b8d1be06c6bd8f82b4e2b04a5",
+      "pool_sha256": "9fe71f3604adc7eb5487f3c09136996bab8a7acf022485ac641ee3040f721f89",
+      "ink_prediction_sha256": "91bb578aa29065bfc29054e12992cab8cfa806b3080a4a0e6174067e08c30e6d",
+      "auc_before": 0.7398212626523962,
+      "auc_after": 0.7398212626523962,
+      "ap_before": 0.5098486062512101,
+      "ap_after": 0.5098486062512101,
+      "n_labeled_pixels": 6687,
+      "exact_prediction": true
+    },
+    {
+      "tile": "fresh-37-38",
+      "source_sha256": "7a5fbc7b1fe6ce9ea673bda120197b9e03e352241770e6ea103a222d18853168",
+      "pool_sha256": "d53548f3d135bf2420f1cbfd2bfd28a8254448fb6634fef2018be338525dcc51",
+      "ink_prediction_sha256": "c503a996c2fadd0f6495204c1d6f453734157e101a3bf759a6fec0c2562e50d2",
+      "auc_before": 0.9517137405880549,
+      "auc_after": 0.9517137405880549,
+      "ap_before": 0.9167793788000789,
+      "ap_after": 0.9167793788000789,
+      "n_labeled_pixels": 4269,
+      "exact_prediction": true
+    }
+  ]
+}

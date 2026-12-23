@@ -1,0 +1,62 @@
+{
+  "note": "Fresh local retest through the exact public-package reproducibility script, one pair per specimen. Exact output hashes and metadata checked; one-repeat timings not used as primary evidence.",
+  "rows": [
+    {
+      "specimen": "tile-1",
+      "source_sha256": "3fd67fa99c9fe0a820c5f166eebde6e61347455b8d1be06c6bd8f82b4e2b04a5",
+      "output_sha256": "9fe71f3604adc7eb5487f3c09136996bab8a7acf022485ac641ee3040f721f89",
+      "raw_times_ms": {
+        "original": [
+          21.608562000437814
+        ],
+        "candidate": [
+          13.837467000485049
+        ]
+      },
+      "median_ms": {
+        "original": 21.608562000437814,
+        "candidate": 13.837467000485049
+      },
+      "metadata_exact": true,
+      "native_library": "_reader.cpython-312-x86_64-linux-gnu.so"
+    },
+    {
+      "specimen": "tile-2",
+      "source_sha256": "7a5fbc7b1fe6ce9ea673bda120197b9e03e352241770e6ea103a222d18853168",
+      "output_sha256": "d53548f3d135bf2420f1cbfd2bfd28a8254448fb6634fef2018be338525dcc51",
+      "raw_times_ms": {
+        "original": [
+          66.5523329998905
+        ],
+        "candidate": [
+          17.059421999874758
+        ]
+      },
+      "median_ms": {
+        "original": 66.5523329998905,
+        "candidate": 17.059421999874758
+      },
+      "metadata_exact": true,
+      "native_library": "_reader.cpython-312-x86_64-linux-gnu.so"
+    },
+    {
+      "specimen": "roi",
+      "source_sha256": "c625bb60e592ff0ebbe86a5403abe9b63e06aa7339517615f4611a7938905c07",
+      "output_sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176",
+      "raw_times_ms": {
+        "original": [
+          128.63280900000973
+        ],
+        "candidate": [
+          90.63877400058118
+        ]
+      },
+      "median_ms": {
+        "original": 128.63280900000973,
+        "candidate": 90.63877400058118
+      },
+      "metadata_exact": true,
+      "native_library": "_reader.cpython-312-x86_64-linux-gnu.so"
+    }
+  ]
+}

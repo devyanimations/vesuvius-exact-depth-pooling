@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "original": {
+      "baseline_peak_kib": 35556,
+      "pipeline_peak_kib": 210048,
+      "delta_peak_kib": 174492,
+      "ms": 130.914072
+    },
+    "byte_parity": {
+      "baseline_peak_kib": 35564,
+      "pipeline_peak_kib": 102460,
+      "delta_peak_kib": 66892,
+      "ms": 100.053103
+    }
+  },
+  "runs": {
+    "original": [
+      {
+        "baseline_peak_kib": 35556,
+        "pipeline_peak_kib": 210012,
+        "delta_peak_kib": 174456,
+        "ms": 159.942173,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35560,
+        "pipeline_peak_kib": 210220,
+        "delta_peak_kib": 174660,
+        "ms": 130.914072,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35540,
+        "pipeline_peak_kib": 210064,
+        "delta_peak_kib": 174524,
+        "ms": 128.657957,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35648,
+        "pipeline_peak_kib": 210016,
+        "delta_peak_kib": 174368,
+        "ms": 157.982612,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35532,
+        "pipeline_peak_kib": 209872,
+        "delta_peak_kib": 174340,
+        "ms": 117.857314,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35556,
+        "pipeline_peak_kib": 210204,
+        "delta_peak_kib": 174648,
+        "ms": 142.014364,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35556,
+        "pipeline_peak_kib": 210048,
+        "delta_peak_kib": 174492,
+        "ms": 115.549898,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      }
+    ],
+    "byte_parity": [
+      {
+        "baseline_peak_kib": 35540,
+        "pipeline_peak_kib": 102568,
+        "delta_peak_kib": 67028,
+        "ms": 135.877861,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35568,
+        "pipeline_peak_kib": 102236,
+        "delta_peak_kib": 66668,
+        "ms": 138.499096,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35564,
+        "pipeline_peak_kib": 102552,
+        "delta_peak_kib": 66988,
+        "ms": 99.982664,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35696,
+        "pipeline_peak_kib": 102360,
+        "delta_peak_kib": 66664,
+        "ms": 123.740767,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35568,
+        "pipeline_peak_kib": 102460,
+        "delta_peak_kib": 66892,
+        "ms": 100.053103,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35544,
+        "pipeline_peak_kib": 102412,
+        "delta_peak_kib": 66868,
+        "ms": 92.001606,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      },
+      {
+        "baseline_peak_kib": 35564,
+        "pipeline_peak_kib": 102604,
+        "delta_peak_kib": 67040,
+        "ms": 93.141514,
+        "sha256": "247cd926a53a22340ad4f1f8eb1e82efc62c15cd22abaf43e075bd02d6c12176"
+      }
+    ]
+  },
+  "note": "Fresh Linux process per trial; peak RSS includes native reader/writer; actual local real captured CT fixture.",
+  "public_extract_note": "Reviewed candidate only; local fresh-process measurement, not Colab."
+}

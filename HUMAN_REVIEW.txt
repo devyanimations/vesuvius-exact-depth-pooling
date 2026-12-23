@@ -1,0 +1,13 @@
+Human review commentary — Devon's own words, unedited; authorship directly attested by Devon.
+
+my_question:
+I wanted to see how much of the speedup I saw when testing on my phone would carry over to the actual software, and whether the size of the sample would make much of a difference.
+
+my_observations:
+No visual differences. The difference maps were completely black, and mismatched voxels across all three samples were non-existent. The optimized method took roughly 21–25% less time. Improvement was way more consistent across sample sizes than it was in the browser.
+
+my_code_review:
+The calculations could be done using integers instead of floating-point numbers while still keeping the original rounding behavior. I'm no programmer, but I definitely see holding up is important, especially when working with image data where small differences could affect subsequent processing.
+
+my_conclusion:
+As a digital artist, I'm pretty familiar with how seemingly small improvements in processing time can add up over thousands of frames. I think there's value in reducing processing time by this much without changing the output. I'm still curious how much time this would actually save someone working on an entire scroll.

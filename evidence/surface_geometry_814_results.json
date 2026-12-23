@@ -1,0 +1,29 @@
+{
+  "key": "814",
+  "shape": [
+    109,
+    2130,
+    3455
+  ],
+  "present_chunks": 307,
+  "summary": {
+    "reviewed_byte_parity_4": {
+      "elapsed_ms": 866.910218,
+      "pipeline_peak_kib": 659352
+    },
+    "original_4": {
+      "elapsed_ms": 900.214543,
+      "pipeline_peak_kib": 1096420
+    },
+    "original_8": {
+      "elapsed_ms": 624.182111,
+      "pipeline_peak_kib": 1686580
+    },
+    "reviewed_byte_parity_8": {
+      "elapsed_ms": 464.654631,
+      "pipeline_peak_kib": 835628
+    }
+  },
+  "limitations": "Actual published PHerc0814 source geometry and recorded present-chunk positions; values are reused authentic PHerc1667 samples, not original PHerc0814 full surface. Local native fresh process, repeated sampled data, no cold cache or remote IO.",
+  "note": "Supplementary local geometry surrogate only; not a measured entire scroll; other variants omitted."
+}

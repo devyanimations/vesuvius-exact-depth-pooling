@@ -1,0 +1,47 @@
+--- a/vesuvius/src/vesuvius/ink_detection/preprocessing/prepare_9um_isotropic_input.py
++++ b/vesuvius/src/vesuvius/ink_detection/preprocessing/prepare_9um_isotropic_input.py
+@@ -61,6 +61,27 @@
+     return group, target
+ 
+ 
++def _mean4_uint8(block: np.ndarray) -> np.ndarray:
++    """Pool four uint8 planes with exactly the original ties-to-even rounding."""
++    if block.dtype != np.uint8 or block.ndim != 3 or block.shape[0] != INPUT_Z:
++        raise ValueError(f"Expected {INPUT_Z} uint8 planes, got {block.shape} {block.dtype}")
++    # The sum is at most 1020; uint16 cannot overflow. For any sum s,
++    # round(s / 4) with ties-to-even equals (s + 1 + ((s >> 2) & 1)) >> 2.
++    sums = block[0::4].astype(np.uint16)
++    np.add(sums, block[1::4], out=sums)
++    np.add(sums, block[2::4], out=sums)
++    np.add(sums, block[3::4], out=sums)
++    # The tie parity needs only one bit. Keep it in one byte per
++    # output voxel; bitwise-AND yields 0 or 4 before the safe cast.
++    parity = np.empty(sums.shape, dtype=np.uint8)
++    np.bitwise_and(sums, 4, out=parity, casting="unsafe")
++    parity >>= 2
++    sums += 1
++    sums += parity
++    sums >>= 2
++    return sums.astype(np.uint8)
++
++
+ def prepare_isotropic_input(
+     input_zarr: str,
+     output_zarr: Path,
+@@ -102,14 +123,8 @@
+ 
+     def process(tile: tuple[int, int, int, int]) -> None:
+         y0, y1, x0, x1 = tile
+-        block_ZYX = np.asarray(
+-            source[z0:z1, y0:y1, x0:x1], dtype=np.float32
+-        )
+-        pooled_ZYX = np.rint(
+-            block_ZYX.reshape(
+-                OUTPUT_Z, POOL_Z, y1 - y0, x1 - x0
+-            ).mean(axis=1)
+-        ).astype(np.uint8)
++        block_ZYX = np.asarray(source[z0:z1, y0:y1, x0:x1])
++        pooled_ZYX = _mean4_uint8(block_ZYX)
+         target[:, y0:y1, x0:x1] = pooled_ZYX
+ 
+     with ThreadPoolExecutor(max_workers=workers) as pool:
